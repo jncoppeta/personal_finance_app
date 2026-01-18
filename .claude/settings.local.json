@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(where npm:*)",
+      "Bash(npm install:*)",
+      "Bash(cmd.exe /c \"npm install\")",
+      "Bash(/c/Program Files/nodejs/npm.cmd install)",
+      "Bash(/c/Program Files/nodejs/npm.cmd run build)",
+      "Bash(/c/Program Files/nodejs/npm.cmd install @types/node --save-dev)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite build)",
+      "Bash(npm run build:*)"
+    ]
+  }
+}
